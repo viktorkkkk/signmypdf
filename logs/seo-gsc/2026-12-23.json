@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-23",
+  "timestamp": "2026-12-23T09:19:03.223Z",
+  "property": "sc-domain:signmypdf.io",
+  "sitemap": "https://www.signmypdf.io/sitemap.xml",
+  "issueCount": 1,
+  "ok": false,
+  "issues": [
+    "GSC: sitemap last downloaded 8.4 days ago (threshold: 7d). Google has stopped re-fetching — investigate."
+  ],
+  "facts": {
+    "propertyPermission": "siteOwner",
+    "allProperties": [
+      {
+        "siteUrl": "https://signmypdf.io/",
+        "permissionLevel": "siteOwner"
+      },
+      {
+        "siteUrl": "sc-domain:signmypdf.io",
+        "permissionLevel": "siteOwner"
+      }
+    ],
+    "sitemapSubmitted": "2026-08-03T09:02:46.644Z",
+    "sitemapDownloaded": "2026-12-14T22:58:47.733Z",
+    "sitemapErrors": "0",
+    "sitemapWarnings": "0",
+    "sitemapWebUrlCount": "197",
+    "sitemapWebIndexed": "0",
+    "impressions28d": 27448,
+    "clicks28d": 167,
+    "avgPosition28d": 15.559895074322355,
+    "topPages": [
+      {
+        "url": "https://www.signmypdf.io/blog/sign-multiple-pdf-pages",
+        "impressions": 1216,
+        "clicks": 38,
+        "position": 7
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/signature-disappears-pdf-fix",
+        "impressions": 4153,
+        "clicks": 27,
+        "position": 6.6
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/pdf-form-fields-not-working-fix",
+        "impressions": 2046,
+        "clicks": 15,
+        "position": 9.3
+      },
+      {
+        "url": "https://www.signmypdf.io/",
+        "impressions": 169,
+        "clicks": 13,
+        "position": 6.7
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/sign-pdf-no-editing-allowed",
+        "impressions": 706,
+        "clicks": 10,
+        "position": 8.3
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/docusign-alternative-free",
+        "impressions": 1570,
+        "clicks": 8,
+        "position": 15.1
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/fill-pdf-checkbox-not-working",
+        "impressions": 1123,
+        "clicks": 8,
+        "position": 7.2
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/fill-bank-form-pdf-online",
+        "impressions": 223,
+        "clicks": 5,
+        "position": 12.5
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/password-protect-pdf-on-android",
+        "impressions": 45,
+        "clicks": 5,
+        "position": 7.4
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/password-protect-pdf-on-chromebook",
+        "impressions": 157,
+        "clicks": 3,
+        "position": 6.5
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/sign-pdf-on-iphone-free",
+        "impressions": 2354,
+        "clicks": 3,
+        "position": 18.4
+      },
+      {
+        "url": "https://www.signmypdf.io/protect",
+        "impressions": 39,
+        "clicks": 3,
+        "position": 10.9
+      },
+      {
+        "url": "https://www.signmypdf.io/sign-pdf-chrome-extension",
+        "impressions": 352,
+        "clicks": 3,
+        "position": 12.6
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/fill-affidavit-pdf-online",
+        "impressions": 237,
+        "clicks": 2,
+        "position": 9.5
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/owner-password-vs-user-password",
+        "impressions": 296,
+        "clicks": 2,
+        "position": 7.1
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/pdf-signature-grayed-out-fix",
+        "impressions": 609,
+        "clicks": 2,
+        "position": 8.5
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/pdf-signature-invalid-error-fix",
+        "impressions": 285,
+        "clicks": 2,
+        "position": 10
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/protected-pdf-wont-open-some-devices",
+        "impressions": 859,
+        "clicks": 2,
+        "position": 13.6
+      },
+      {
+        "url": "https://signmypdf.io/",
+        "impressions": 2,
+        "clicks": 1,
+        "position": 1
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/can-protected-pdf-be-hacked",
+        "impressions": 61,
+        "clicks": 1,
+        "position": 7.4
+      }
+    ],
+    "pagesWithImpressions28d": 20
+  }
+}
