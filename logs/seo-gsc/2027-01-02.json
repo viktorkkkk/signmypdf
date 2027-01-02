@@ -1,0 +1,156 @@
+{
+  "date": "2027-01-02",
+  "timestamp": "2027-01-02T09:43:28.620Z",
+  "property": "sc-domain:signmypdf.io",
+  "sitemap": "https://www.signmypdf.io/sitemap.xml",
+  "issueCount": 1,
+  "ok": false,
+  "issues": [
+    "GSC: sitemap last downloaded 8.8 days ago (threshold: 7d). Google has stopped re-fetching — investigate."
+  ],
+  "facts": {
+    "propertyPermission": "siteOwner",
+    "allProperties": [
+      {
+        "siteUrl": "https://signmypdf.io/",
+        "permissionLevel": "siteOwner"
+      },
+      {
+        "siteUrl": "sc-domain:signmypdf.io",
+        "permissionLevel": "siteOwner"
+      }
+    ],
+    "sitemapSubmitted": "2026-08-03T09:02:46.644Z",
+    "sitemapDownloaded": "2026-12-24T13:54:05.898Z",
+    "sitemapErrors": "0",
+    "sitemapWarnings": "0",
+    "sitemapWebUrlCount": "197",
+    "sitemapWebIndexed": "0",
+    "impressions28d": 26072,
+    "clicks28d": 116,
+    "avgPosition28d": 17.398972077324334,
+    "topPages": [
+      {
+        "url": "https://www.signmypdf.io/blog/signature-disappears-pdf-fix",
+        "impressions": 3035,
+        "clicks": 21,
+        "position": 7
+      },
+      {
+        "url": "https://www.signmypdf.io/",
+        "impressions": 142,
+        "clicks": 13,
+        "position": 5.5
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/sign-multiple-pdf-pages",
+        "impressions": 1008,
+        "clicks": 12,
+        "position": 7.4
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/password-protect-pdf-on-chromebook",
+        "impressions": 209,
+        "clicks": 8,
+        "position": 7
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/pdf-form-fields-not-working-fix",
+        "impressions": 1439,
+        "clicks": 8,
+        "position": 9.8
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/docusign-alternative-free",
+        "impressions": 1454,
+        "clicks": 5,
+        "position": 15.4
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/fill-pdf-checkbox-not-working",
+        "impressions": 932,
+        "clicks": 4,
+        "position": 7.3
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/fill-bank-form-pdf-online",
+        "impressions": 109,
+        "clicks": 3,
+        "position": 9.5
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/fix-typo-on-signed-pdf",
+        "impressions": 135,
+        "clicks": 3,
+        "position": 5.7
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/password-protect-pdf-on-android",
+        "impressions": 36,
+        "clicks": 3,
+        "position": 10
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/pdf-signature-grayed-out-fix",
+        "impressions": 601,
+        "clicks": 3,
+        "position": 9.9
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/sign-pdf-no-editing-allowed",
+        "impressions": 386,
+        "clicks": 3,
+        "position": 8.2
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/sign-pdf-on-iphone-free",
+        "impressions": 2401,
+        "clicks": 3,
+        "position": 19.5
+      },
+      {
+        "url": "https://www.signmypdf.io/protect",
+        "impressions": 33,
+        "clicks": 3,
+        "position": 6.4
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/can-protected-pdf-be-hacked",
+        "impressions": 71,
+        "clicks": 2,
+        "position": 7
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/fill-affidavit-pdf-online",
+        "impressions": 425,
+        "clicks": 2,
+        "position": 10.1
+      },
+      {
+        "url": "https://www.signmypdf.io/blog/pdf-signature-invalid-error-fix",
+        "impressions": 203,
+        "clicks": 2,
+        "position": 9.4
+      },
+      {
+        "url": "https://www.signmypdf.io/sign",
+        "impressions": 185,
+        "clicks": 2,
+        "position": 13.6
+      },
+      {
+        "url": "https://www.signmypdf.io/sign-nda",
+        "impressions": 243,
+        "clicks": 2,
+        "position": 41.7
+      },
+      {
+        "url": "https://www.signmypdf.io/sign-pdf-chrome-extension",
+        "impressions": 286,
+        "clicks": 2,
+        "position": 14.6
+      }
+    ],
+    "pagesWithImpressions28d": 20
+  }
+}
